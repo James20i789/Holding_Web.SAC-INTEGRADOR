@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/web/index.html</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/test/testConection.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/src/java/Dao/IMPL/UsuarioImpl.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/src/java/controller/LogoutServlet.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/src/java/controller/LoginServlet.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/src/java/controller/UsuarioServlet.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/src/java/controller/ProductoServlet.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/src/java/Modelos/Usuario.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/src/java/controller/AuthFilter.java</file>
+            <file>file:/C:/Users/HP/Documents/NetBeansProjects/Holding_Web/web/css/style.css</file>
+        </group>
+    </open-files>
+</project-private>
