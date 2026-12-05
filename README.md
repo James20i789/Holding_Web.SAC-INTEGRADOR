@@ -2,15 +2,6 @@
 
 Holding Web es un sistema web de ventas para el restaurante y pollería **El Batán**. Reúne en una misma aplicación el menú y el carrito del cliente, las comandas del personal, la recepción de pedidos, el seguimiento en cocina y la administración del catálogo y las ventas.
 
-## HECHO POR
-
-**James Rios · [@James20i789](https://github.com/James20i789)**
-
-![Avatar público de James Rios](https://avatars.githubusercontent.com/u/197356014?v=4&s=120)
-
-- **Bio de GitHub** · Programador en desarrollo.
-- **Perfiles públicos** · [GitHub](https://github.com/James20i789) · [Instagram](https://www.instagram.com/jamechouu.rs__/) · [Facebook](https://web.facebook.com/james.alfredo.3979489/).
-
 ## Funciones por rol
 
 El [inicio de sesión](Holding_Web/web/index.html) dirige al usuario a la vista asociada con su rol. El [formulario de registro](Holding_Web/web/pages/FormularioRegistro.html) permite crear cuentas de cliente.
@@ -106,6 +97,20 @@ Todas las rutas usan el prefijo `/Holding_Web`. El inicio de sesión establece l
 3. Crea una categoría y un producto con stock desde administración. Registra un pedido desde el menú o el panel de mozo y verifica que se descuente la cantidad pedida.
 4. Acepta el pedido en el panel de delivery y actualízalo en cocina hasta marcarlo como listo. Confirma que la venta figure en el panel de administración.
 
-## Derechos de autor
+## AUTOR DEL REPOSITORIO
 
-© 2026 **James Rios (@James20i789)**. Todos los derechos reservados sobre las aportaciones originales de su autoría. Las dependencias de terceros se rigen por sus respectivas licencias.
+<table>
+  <tr>
+    <td align="center" valign="middle" width="120">
+      <a href="https://github.com/James20i789"><img src="https://avatars.githubusercontent.com/u/197356014?v=4" width="92" height="92" alt="Avatar de James Rios"></a>
+    </td>
+    <td valign="middle">
+      <strong><code> JamesRios</code></strong><br>
+     Programador en formación <strong> | Desarrollo del restaurante - Holding Web S.A.C. </strong>.
+      <br><br>
+      <a href="https://github.com/James20i789">@James20i789</a> · <a href="https://www.instagram.com/jamechouu.rs__/">Instagram</a> · <a href="https://web.facebook.com/james.alfredo.3979489/">Facebook</a>
+    </td>
+  </tr>
+</table>
+
+<sub>© 2026 James Rios</sub>
